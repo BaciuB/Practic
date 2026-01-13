@@ -3,15 +3,15 @@ package org.example.model;
 public class Tribut {
     int id;
     String name;
-    int district;
+    int distrikt;
     Status status;
     int skillLevel;
 
     public Tribut(){}
-    public Tribut(int id, String name, int district, Status status, int skillLevel) {
+    public Tribut(int id, String name, int distrikt, Status status, int skillLevel) {
         this.id = id;
         this.name = name;
-        this.district = district;
+        this.distrikt = distrikt;
         this.status = status;
         this.skillLevel = skillLevel;
     }
@@ -31,11 +31,11 @@ public class Tribut {
     }
 
     public int getDistrikt() {
-        return district;
+        return distrikt;
     }
 
-    public void setDistrikt(int district) {
-        this.district = district;
+    public void setDistrikt(int distrikt) {
+        this.distrikt = distrikt;
     }
 
     public Status getStatus() {
@@ -56,7 +56,7 @@ public class Tribut {
 
     @Override
     public String toString() {
-        return "Tribut [id=" + id + ", name=" + name + ", district=" + district + ", status=" + status
+        return "Tribut [id=" + id + ", name=" + name + ", district=" + distrikt + ", status=" + status
                 + ", skillLevel=" + skillLevel + "]";
     }
 }
