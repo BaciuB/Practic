@@ -61,6 +61,31 @@ public class Main {
             }
         }
 
+        //3.)
+        System.out.println("\nTributii sortati dupa skillLevel descrescator si nume crescator:");
+        tributes.sort((t1, t2) -> {
+            int skillCompare = Integer.compare(t2.getSkillLevel(), t1.getSkillLevel());
+            if (skillCompare != 0) {
+                return skillCompare;
+            }
+            return t1.getName().compareToIgnoreCase(t2.getName());
+        });
+        for (Tribut t : tributes) {
+            System.out.println(t);
+        }
 
+
+        //4.)
+        try (BufferedWriter bw = new BufferedWriter(new FileWriter("tributes_sorted.txt"))) {
+            for (Tribut t : tributes) {
+                bw.write(t.toString());
+                bw.newLine();
+            }
+            System.out.println("\nFisierul tributes_sorted.txt a fost creat cu succes.");
+        } catch (IOException e) {
+            System.out.println("Eroare la scrierea fisierului: " + e.getMessage());
+        }
+
+        //6.)
     }
 }
