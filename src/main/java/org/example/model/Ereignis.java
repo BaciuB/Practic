@@ -48,4 +48,10 @@ public class Ereignis {
         this.day = day;
     }
 
+    @Override
+    public String toString() {
+        return "Ereignis [id=" + id + ", tributId=" + tributId + ", typ=" + typ + ", points=" + points + ", day=" + day + "]";
+    }
+
+    
 }
